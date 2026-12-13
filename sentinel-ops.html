@@ -1,9 +1,271 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sentinel Ops | Pratusha Pandey</title>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=6"></head><body>
-<nav class="wrap"><strong>PP</strong><div><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" class="on">Projects</a><a href="contact.html">Contact</a></div></nav>
-<main class="wrap"><span class="tag" style="margin-top:56px">Personal · Design stage</span><h1 class="grad" style="margin-top:0">Sentinel Ops</h1><p class="lead">A team of AI agents that investigates software incidents and proposes a fix for a human to approve.</p><h2>The problem</h2><p>When a service fails, engineers dig through alerts, logs and runbooks under pressure. Sentinel Ops gathers the evidence and drafts the next step.</p><h2>Overview</h2><p style="margin-bottom:14px">An incident at night means many tabs: alerts, logs, dashboards and old notes. Sentinel Ops is designed to gather that evidence into one clear report with a suggested next step.</p><p style="margin-bottom:14px">Several focused agents share the work, and a critic challenges the plan before a person sees it. Nothing runs without human approval.</p><h2>Planned flow</h2><p class="lead">Follow the data from left to right. Outputs shown are illustrative.</p><ol class="pipe"><li style="--d:0.0s;--t:7.2s"><div class="scene"><svg viewBox="0 0 120 92" aria-hidden="true"><path d="M60 12L102 80H18Z" fill="#ffb86b" stroke="#a85a1f" stroke-width="5" stroke-linejoin="round"/><text x="60" y="70" text-anchor="middle" font-size="36" font-weight="800" fill="#10122a">!</text></svg></div><div><span class="tag">Step 1</span><h3>Alert</h3><p>A service failure raises an alert.</p><code>→ Incident ticket</code></div></li><li style="--d:1.2s;--t:7.2s"><div class="scene"><svg viewBox="0 0 120 92" aria-hidden="true"><line x1="60" y1="45" x2="20" y2="22" stroke="#9aa0e0" stroke-width="2.5"/><polygon points="10,14 16.3,10.22 34.3,10.22 28,14" fill="#ffd09a"/><polygon points="28,14 34.3,10.22 34.3,28.22 28,32" fill="#a85a1f"/><rect x="10" y="14" width="18" height="18" fill="#ffb86b"/><line x1="60" y1="45" x2="100" y2="20" stroke="#9aa0e0" stroke-width="2.5"/><polygon points="90,12 96.3,8.22 114.3,8.22 108,12" fill="#b4fff0"/><polygon points="108,12 114.3,8.22 114.3,26.22 108,30" fill="#1f7a72"/><rect x="90" y="12" width="18" height="18" fill="#6be4d0"/><line x1="60" y1="45" x2="22" y2="70" stroke="#9aa0e0" stroke-width="2.5"/><polygon points="12,62 18.3,58.22 36.3,58.22 30,62" fill="#b4fff0"/><polygon points="30,62 36.3,58.22 36.3,76.22 30,80" fill="#1f7a72"/><rect x="12" y="62" width="18" height="18" fill="#6be4d0"/><line x1="60" y1="45" x2="98" y2="70" stroke="#9aa0e0" stroke-width="2.5"/><polygon points="88,62 94.3,58.22 112.3,58.22 106,62" fill="#ffd09a"/><polygon points="106,62 112.3,58.22 112.3,76.22 106,80" fill="#a85a1f"/><rect x="88" y="62" width="18" height="18" fill="#ffb86b"/><polygon points="44,32 53.8,26.12 81.8,26.12 72,32" fill="#dfbbff"/><polygon points="72,32 81.8,26.12 81.8,54.120000000000005 72,60" fill="#63309a"/><rect x="44" y="32" width="28" height="28" fill="#c58bff"/><text x="58.0" y="50.0" text-anchor="middle" font-size="11" font-weight="700" font-family="system-ui" fill="#10122a">AI</text></svg></div><div><span class="tag">Step 2</span><h3>Triage</h3><p>An agent rates severity and assigns work.</p><code>→ Severity + tasks</code></div></li><li style="--d:2.4s;--t:7.2s"><div class="scene"><svg viewBox="0 0 120 92" aria-hidden="true"><circle cx="54" cy="40" r="26" fill="#2a2f63" stroke="#6be4d0" stroke-width="7"/><line x1="73" y1="60" x2="98" y2="82" stroke="#6be4d0" stroke-width="10" stroke-linecap="round"/><polygon points="42,32 48.3,28.22 66.3,28.22 60,32" fill="#ffd09a"/><polygon points="60,32 66.3,28.22 66.3,46.22 60,50" fill="#a85a1f"/><rect x="42" y="32" width="18" height="18" fill="#ffb86b"/></svg></div><div><span class="tag">Step 3</span><h3>Investigate</h3><p>Agents search logs, metrics and runbooks.</p><code>→ Evidence list</code></div></li><li style="--d:3.6s;--t:7.2s"><div class="scene"><svg viewBox="0 0 120 92" aria-hidden="true"><polygon points="30,62 35.6,58.64 51.6,58.64 46,62" fill="#dfbbff"/><polygon points="46,62 51.6,58.64 51.6,74.64 46,78" fill="#63309a"/><rect x="30" y="62" width="16" height="16" fill="#c58bff"/><polygon points="52,62 57.6,58.64 73.6,58.64 68,62" fill="#dfbbff"/><polygon points="68,62 73.6,58.64 73.6,74.64 68,78" fill="#63309a"/><rect x="52" y="62" width="16" height="16" fill="#c58bff"/><polygon points="74,62 79.6,58.64 95.6,58.64 90,62" fill="#dfbbff"/><polygon points="90,62 95.6,58.64 95.6,74.64 90,78" fill="#63309a"/><rect x="74" y="62" width="16" height="16" fill="#c58bff"/><polygon points="30,43 35.6,39.64 51.6,39.64 46,43" fill="#ffd09a"/><polygon points="46,43 51.6,39.64 51.6,55.64 46,59" fill="#a85a1f"/><rect x="30" y="43" width="16" height="16" fill="#ffb86b"/><polygon points="52,43 57.6,39.64 73.6,39.64 68,43" fill="#ffd09a"/><polygon points="68,43 73.6,39.64 73.6,55.64 68,59" fill="#a85a1f"/><rect x="52" y="43" width="16" height="16" fill="#ffb86b"/><polygon points="74,43 79.6,39.64 95.6,39.64 90,43" fill="#ffd09a"/><polygon points="90,43 95.6,39.64 95.6,55.64 90,59" fill="#a85a1f"/><rect x="74" y="43" width="16" height="16" fill="#ffb86b"/><polygon points="30,24 35.6,20.64 51.6,20.64 46,24" fill="#dfbbff"/><polygon points="46,24 51.6,20.64 51.6,36.64 46,40" fill="#63309a"/><rect x="30" y="24" width="16" height="16" fill="#c58bff"/><polygon points="52,24 57.6,20.64 73.6,20.64 68,24" fill="#dfbbff"/><polygon points="68,24 73.6,20.64 73.6,36.64 68,40" fill="#63309a"/><rect x="52" y="24" width="16" height="16" fill="#c58bff"/><polygon points="74,24 79.6,20.64 95.6,20.64 90,24" fill="#dfbbff"/><polygon points="90,24 95.6,20.64 95.6,36.64 90,40" fill="#63309a"/><rect x="74" y="24" width="16" height="16" fill="#c58bff"/></svg></div><div><span class="tag">Step 4</span><h3>Plan and critique</h3><p>A planner proposes a fix and a critic challenges it.</p><code>→ Reviewed plan</code></div></li><li style="--d:4.8s;--t:7.2s"><div class="scene"><svg viewBox="0 0 120 92" aria-hidden="true"><circle cx="60" cy="28" r="17" fill="#f2bd98"/><path d="M28 84Q30 48 60 48Q90 48 92 84Z" fill="#ffb86b"/></svg></div><div><span class="tag">Step 5</span><h3>Human approval</h3><p>An engineer accepts or rejects the plan.</p><code>→ Decision</code></div></li><li style="--d:6.0s;--t:7.2s"><div class="scene"><svg viewBox="0 0 120 92" aria-hidden="true"><path d="M60 8L96 22V48Q90 76 60 86Q30 76 24 48V22Z" fill="#c58bff"/><path d="M42 46l13 13 24-28" fill="none" stroke="#10122a" stroke-width="8"/></svg></div><div><span class="tag">Step 6</span><h3>Safe action</h3><p>Only an approved step runs, and it is logged.</p><code>→ Audit trail</code></div></li></ol><h2>Planned features</h2><div class="grid"><div class="card feature"><h3>Specialist agents</h3><p>Triage, investigation, retrieval, planning and critique.</p></div><div class="card feature"><h3>Evidence first</h3><p>Every suggestion will show the logs behind it.</p></div><div class="card feature"><h3>Human approval</h3><p>A person stays in control of every action.</p></div><div class="card feature"><h3>Replay testing</h3><p>Simulated incidents to score the diagnosis.</p></div></div><h2>What it aims to prove</h2><ul class="list"><li>Goal: replay simulated incidents to score root-cause accuracy</li><li>Goal: full audit trail of every agent step</li><li>Goal: guardrails so no action runs without approval</li></ul><h2>Planned stack</h2><div class="chips"><span>Python</span><span>LangGraph</span><span>FastAPI</span><span>AWS Bedrock</span><span>DynamoDB</span><span>FAISS</span><span>Docker</span></div><h2>Planned technical design</h2><div class="grid"><div class="card feature"><h3>State-graph orchestration</h3><p>A LangGraph supervisor routes work between specialist agents with checkpointed state.</p></div><div class="card feature"><h3>ReAct tool use</h3><p>Agents alternate reasoning and tool calls over logs and metrics.</p></div><div class="card feature"><h3>Typed contracts</h3><p>Schema-validated messages between agents, with retries on malformed output.</p></div><div class="card feature"><h3>Safety controls</h3><p>Least-privilege tools, a human approval gate and idempotent actions.</p></div><div class="card feature"><h3>Resilience</h3><p>Timeouts, iteration limits and circuit breakers stop runaway loops.</p></div><div class="card feature"><h3>Observability</h3><p>OpenTelemetry traces record latency, token cost and every decision.</p></div></div><blockquote>“Automate the search, keep the human in charge.”</blockquote><a class="btn ghost" href="projects.html">← All projects</a></main>
-<footer class="wrap">© 2026 Pratusha Pandey</footer>
-<details class="bot"><summary class="btn">Ask me</summary><iframe src="https://pratushapandey-chatbot.onrender.com" title="Portfolio assistant" loading="lazy"></iframe></details></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sentinel Ops | Pratusha Pandey</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css?v=6" />
+  </head>
+  <body>
+    <nav class="wrap">
+      <strong>PP</strong>
+      <div>
+        <a href="index.html">Home</a><a href="about.html">About</a
+        ><a href="projects.html" class="on">Projects</a><a href="contact.html">Contact</a>
+      </div>
+    </nav>
+    <main class="wrap">
+      <span class="tag" style="margin-top: 56px">Personal · Design stage</span>
+      <h1 class="grad" style="margin-top: 0">Sentinel Ops</h1>
+      <p class="lead">
+        A team of AI agents that investigates software incidents and proposes a fix for a human to approve.
+      </p>
+      <h2>The problem</h2>
+      <p>
+        When a service fails, engineers dig through alerts, logs and runbooks under pressure. Sentinel Ops
+        gathers the evidence and drafts the next step.
+      </p>
+      <h2>Overview</h2>
+      <p style="margin-bottom: 14px">
+        An incident at night means many tabs: alerts, logs, dashboards and old notes. Sentinel Ops is designed
+        to gather that evidence into one clear report with a suggested next step.
+      </p>
+      <p style="margin-bottom: 14px">
+        Several focused agents share the work, and a critic challenges the plan before a person sees it.
+        Nothing runs without human approval.
+      </p>
+      <h2>Planned flow</h2>
+      <p class="lead">Follow the data from left to right. Outputs shown are illustrative.</p>
+      <ol class="pipe">
+        <li style="--d: 0s; --t: 7.2s">
+          <div class="scene">
+            <svg viewBox="0 0 120 92" aria-hidden="true">
+              <path
+                d="M60 12L102 80H18Z"
+                fill="#ffb86b"
+                stroke="#a85a1f"
+                stroke-width="5"
+                stroke-linejoin="round"
+              />
+              <text x="60" y="70" text-anchor="middle" font-size="36" font-weight="800" fill="#10122a">
+                !
+              </text>
+            </svg>
+          </div>
+          <div>
+            <span class="tag">Step 1</span>
+            <h3>Alert</h3>
+            <p>A service failure raises an alert.</p>
+            <code>→ Incident ticket</code>
+          </div>
+        </li>
+        <li style="--d: 1.2s; --t: 7.2s">
+          <div class="scene">
+            <svg viewBox="0 0 120 92" aria-hidden="true">
+              <line x1="60" y1="45" x2="20" y2="22" stroke="#9aa0e0" stroke-width="2.5" />
+              <polygon points="10,14 16.3,10.22 34.3,10.22 28,14" fill="#ffd09a" />
+              <polygon points="28,14 34.3,10.22 34.3,28.22 28,32" fill="#a85a1f" />
+              <rect x="10" y="14" width="18" height="18" fill="#ffb86b" />
+              <line x1="60" y1="45" x2="100" y2="20" stroke="#9aa0e0" stroke-width="2.5" />
+              <polygon points="90,12 96.3,8.22 114.3,8.22 108,12" fill="#b4fff0" />
+              <polygon points="108,12 114.3,8.22 114.3,26.22 108,30" fill="#1f7a72" />
+              <rect x="90" y="12" width="18" height="18" fill="#6be4d0" />
+              <line x1="60" y1="45" x2="22" y2="70" stroke="#9aa0e0" stroke-width="2.5" />
+              <polygon points="12,62 18.3,58.22 36.3,58.22 30,62" fill="#b4fff0" />
+              <polygon points="30,62 36.3,58.22 36.3,76.22 30,80" fill="#1f7a72" />
+              <rect x="12" y="62" width="18" height="18" fill="#6be4d0" />
+              <line x1="60" y1="45" x2="98" y2="70" stroke="#9aa0e0" stroke-width="2.5" />
+              <polygon points="88,62 94.3,58.22 112.3,58.22 106,62" fill="#ffd09a" />
+              <polygon points="106,62 112.3,58.22 112.3,76.22 106,80" fill="#a85a1f" />
+              <rect x="88" y="62" width="18" height="18" fill="#ffb86b" />
+              <polygon points="44,32 53.8,26.12 81.8,26.12 72,32" fill="#dfbbff" />
+              <polygon points="72,32 81.8,26.12 81.8,54.120000000000005 72,60" fill="#63309a" />
+              <rect x="44" y="32" width="28" height="28" fill="#c58bff" />
+              <text
+                x="58.0"
+                y="50.0"
+                text-anchor="middle"
+                font-size="11"
+                font-weight="700"
+                font-family="system-ui"
+                fill="#10122a"
+              >
+                AI
+              </text>
+            </svg>
+          </div>
+          <div>
+            <span class="tag">Step 2</span>
+            <h3>Triage</h3>
+            <p>An agent rates severity and assigns work.</p>
+            <code>→ Severity + tasks</code>
+          </div>
+        </li>
+        <li style="--d: 2.4s; --t: 7.2s">
+          <div class="scene">
+            <svg viewBox="0 0 120 92" aria-hidden="true">
+              <circle cx="54" cy="40" r="26" fill="#2a2f63" stroke="#6be4d0" stroke-width="7" />
+              <line
+                x1="73"
+                y1="60"
+                x2="98"
+                y2="82"
+                stroke="#6be4d0"
+                stroke-width="10"
+                stroke-linecap="round"
+              />
+              <polygon points="42,32 48.3,28.22 66.3,28.22 60,32" fill="#ffd09a" />
+              <polygon points="60,32 66.3,28.22 66.3,46.22 60,50" fill="#a85a1f" />
+              <rect x="42" y="32" width="18" height="18" fill="#ffb86b" />
+            </svg>
+          </div>
+          <div>
+            <span class="tag">Step 3</span>
+            <h3>Investigate</h3>
+            <p>Agents search logs, metrics and runbooks.</p>
+            <code>→ Evidence list</code>
+          </div>
+        </li>
+        <li style="--d: 3.6s; --t: 7.2s">
+          <div class="scene">
+            <svg viewBox="0 0 120 92" aria-hidden="true">
+              <polygon points="30,62 35.6,58.64 51.6,58.64 46,62" fill="#dfbbff" />
+              <polygon points="46,62 51.6,58.64 51.6,74.64 46,78" fill="#63309a" />
+              <rect x="30" y="62" width="16" height="16" fill="#c58bff" />
+              <polygon points="52,62 57.6,58.64 73.6,58.64 68,62" fill="#dfbbff" />
+              <polygon points="68,62 73.6,58.64 73.6,74.64 68,78" fill="#63309a" />
+              <rect x="52" y="62" width="16" height="16" fill="#c58bff" />
+              <polygon points="74,62 79.6,58.64 95.6,58.64 90,62" fill="#dfbbff" />
+              <polygon points="90,62 95.6,58.64 95.6,74.64 90,78" fill="#63309a" />
+              <rect x="74" y="62" width="16" height="16" fill="#c58bff" />
+              <polygon points="30,43 35.6,39.64 51.6,39.64 46,43" fill="#ffd09a" />
+              <polygon points="46,43 51.6,39.64 51.6,55.64 46,59" fill="#a85a1f" />
+              <rect x="30" y="43" width="16" height="16" fill="#ffb86b" />
+              <polygon points="52,43 57.6,39.64 73.6,39.64 68,43" fill="#ffd09a" />
+              <polygon points="68,43 73.6,39.64 73.6,55.64 68,59" fill="#a85a1f" />
+              <rect x="52" y="43" width="16" height="16" fill="#ffb86b" />
+              <polygon points="74,43 79.6,39.64 95.6,39.64 90,43" fill="#ffd09a" />
+              <polygon points="90,43 95.6,39.64 95.6,55.64 90,59" fill="#a85a1f" />
+              <rect x="74" y="43" width="16" height="16" fill="#ffb86b" />
+              <polygon points="30,24 35.6,20.64 51.6,20.64 46,24" fill="#dfbbff" />
+              <polygon points="46,24 51.6,20.64 51.6,36.64 46,40" fill="#63309a" />
+              <rect x="30" y="24" width="16" height="16" fill="#c58bff" />
+              <polygon points="52,24 57.6,20.64 73.6,20.64 68,24" fill="#dfbbff" />
+              <polygon points="68,24 73.6,20.64 73.6,36.64 68,40" fill="#63309a" />
+              <rect x="52" y="24" width="16" height="16" fill="#c58bff" />
+              <polygon points="74,24 79.6,20.64 95.6,20.64 90,24" fill="#dfbbff" />
+              <polygon points="90,24 95.6,20.64 95.6,36.64 90,40" fill="#63309a" />
+              <rect x="74" y="24" width="16" height="16" fill="#c58bff" />
+            </svg>
+          </div>
+          <div>
+            <span class="tag">Step 4</span>
+            <h3>Plan and critique</h3>
+            <p>A planner proposes a fix and a critic challenges it.</p>
+            <code>→ Reviewed plan</code>
+          </div>
+        </li>
+        <li style="--d: 4.8s; --t: 7.2s">
+          <div class="scene">
+            <svg viewBox="0 0 120 92" aria-hidden="true">
+              <circle cx="60" cy="28" r="17" fill="#f2bd98" />
+              <path d="M28 84Q30 48 60 48Q90 48 92 84Z" fill="#ffb86b" />
+            </svg>
+          </div>
+          <div>
+            <span class="tag">Step 5</span>
+            <h3>Human approval</h3>
+            <p>An engineer accepts or rejects the plan.</p>
+            <code>→ Decision</code>
+          </div>
+        </li>
+        <li style="--d: 6s; --t: 7.2s">
+          <div class="scene">
+            <svg viewBox="0 0 120 92" aria-hidden="true">
+              <path d="M60 8L96 22V48Q90 76 60 86Q30 76 24 48V22Z" fill="#c58bff" />
+              <path d="M42 46l13 13 24-28" fill="none" stroke="#10122a" stroke-width="8" />
+            </svg>
+          </div>
+          <div>
+            <span class="tag">Step 6</span>
+            <h3>Safe action</h3>
+            <p>Only an approved step runs, and it is logged.</p>
+            <code>→ Audit trail</code>
+          </div>
+        </li>
+      </ol>
+      <h2>Planned features</h2>
+      <div class="grid">
+        <div class="card feature">
+          <h3>Specialist agents</h3>
+          <p>Triage, investigation, retrieval, planning and critique.</p>
+        </div>
+        <div class="card feature">
+          <h3>Evidence first</h3>
+          <p>Every suggestion will show the logs behind it.</p>
+        </div>
+        <div class="card feature">
+          <h3>Human approval</h3>
+          <p>A person stays in control of every action.</p>
+        </div>
+        <div class="card feature">
+          <h3>Replay testing</h3>
+          <p>Simulated incidents to score the diagnosis.</p>
+        </div>
+      </div>
+      <h2>What it aims to prove</h2>
+      <ul class="list">
+        <li>Goal: replay simulated incidents to score root-cause accuracy</li>
+        <li>Goal: full audit trail of every agent step</li>
+        <li>Goal: guardrails so no action runs without approval</li>
+      </ul>
+      <h2>Planned stack</h2>
+      <div class="chips">
+        <span>Python</span><span>LangGraph</span><span>FastAPI</span><span>AWS Bedrock</span
+        ><span>DynamoDB</span><span>FAISS</span><span>Docker</span>
+      </div>
+      <h2>Planned technical design</h2>
+      <div class="grid">
+        <div class="card feature">
+          <h3>State-graph orchestration</h3>
+          <p>A LangGraph supervisor routes work between specialist agents with checkpointed state.</p>
+        </div>
+        <div class="card feature">
+          <h3>ReAct tool use</h3>
+          <p>Agents alternate reasoning and tool calls over logs and metrics.</p>
+        </div>
+        <div class="card feature">
+          <h3>Typed contracts</h3>
+          <p>Schema-validated messages between agents, with retries on malformed output.</p>
+        </div>
+        <div class="card feature">
+          <h3>Safety controls</h3>
+          <p>Least-privilege tools, a human approval gate and idempotent actions.</p>
+        </div>
+        <div class="card feature">
+          <h3>Resilience</h3>
+          <p>Timeouts, iteration limits and circuit breakers stop runaway loops.</p>
+        </div>
+        <div class="card feature">
+          <h3>Observability</h3>
+          <p>OpenTelemetry traces record latency, token cost and every decision.</p>
+        </div>
+      </div>
+      <blockquote>“Automate the search, keep the human in charge.”</blockquote>
+      <a class="btn ghost" href="projects.html">← All projects</a>
+    </main>
+    <footer class="wrap">© 2026 Pratusha Pandey</footer>
+    <details class="bot">
+      <summary class="btn">Ask me</summary>
+      <iframe
+        src="https://pratushapandey-chatbot.onrender.com"
+        title="Portfolio assistant"
+        loading="lazy"
+      ></iframe>
+    </details>
+  </body>
+</html>

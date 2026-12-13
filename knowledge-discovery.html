@@ -1,9 +1,274 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Multi-Agent Knowledge Discovery | Pratusha Pandey</title>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=6"></head><body>
-<nav class="wrap"><strong>PP</strong><div><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" class="on">Projects</a><a href="contact.html">Contact</a></div></nav>
-<main class="wrap"><span class="tag" style="margin-top:56px">Generative AI · Agents</span><h1 class="grad" style="margin-top:0">Multi-Agent Knowledge Discovery</h1><p class="lead">Ask a question, and agents search, reason and summarise.</p><h2>The problem</h2><p>A generative AI platform for question answering, summarisation, knowledge retrieval and research automation.</p><h2>Overview</h2><p style="margin-bottom:14px">Searching through documents by hand is slow. This platform lets a user ask in plain language and get an answer built from the relevant passages.</p><p style="margin-bottom:14px">Retrieval-Augmented Generation finds the context first and then writes the response. Multi-agent workflows add memory, tool calling and step-by-step reasoning for longer tasks.</p><h2>How it works</h2><p class="lead">Follow the data from left to right. Outputs shown are illustrative.</p><ol class="pipe"><li style="--d:0.0s;--t:6.0s"><div class="scene"><svg viewBox="0 0 120 92" aria-hidden="true"><g transform="rotate(0 60 45)"><rect x="40" y="16" width="52" height="66" rx="4" fill="#22264d"/><rect x="34" y="10" width="52" height="66" rx="4" fill="#f4f1ea"/><rect x="41" y="20" width="38" height="4" rx="2" fill="#6be4d0"/><rect x="41" y="29" width="30" height="4" rx="2" fill="#6be4d0"/><rect x="41" y="38" width="22" height="4" rx="2" fill="#6be4d0"/><rect x="41" y="47" width="38" height="4" rx="2" fill="#6be4d0"/><rect x="42" y="58" width="1" height="12" fill="#10122a"/><rect x="46" y="58" width="2" height="12" fill="#10122a"/><rect x="50" y="58" width="3" height="12" fill="#10122a"/><rect x="54" y="58" width="1" height="12" fill="#10122a"/><rect x="58" y="58" width="2" height="12" fill="#10122a"/><rect x="62" y="58" width="3" height="12" fill="#10122a"/><rect x="66" y="58" width="1" height="12" fill="#10122a"/><rect x="70" y="58" width="2" height="12" fill="#10122a"/><rect x="74" y="58" width="3" height="12" fill="#10122a"/><rect x="78" y="58" width="1" height="12" fill="#10122a"/></g></svg></div><div><span class="tag">Step 1</span><h3>Documents</h3><p>Source documents are ingested and prepared.</p><code>→ Passages</code></div></li><li style="--d:1.2s;--t:6.0s"><div class="scene"><svg viewBox="0 0 120 92" aria-hidden="true"><polygon points="12,16 16.55,13.27 29.55,13.27 25,16" fill="#ffd09a"/><polygon points="25,16 29.55,13.27 29.55,26.27 25,29" fill="#a85a1f"/><rect x="12" y="16" width="13" height="13" fill="#ffb86b"/><polygon points="41,53 45.55,50.27 58.55,50.27 54,53" fill="#dfbbff"/><polygon points="54,53 58.55,50.27 58.55,63.27 54,66" fill="#63309a"/><rect x="41" y="53" width="13" height="13" fill="#c58bff"/><polygon points="70,36 74.55,33.27 87.55,33.27 83,36" fill="#b4fff0"/><polygon points="83,36 87.55,33.27 87.55,46.27 83,49" fill="#1f7a72"/><rect x="70" y="36" width="13" height="13" fill="#6be4d0"/><polygon points="99,19 103.55,16.27 116.55,16.27 112,19" fill="#ffd09a"/><polygon points="112,19 116.55,16.27 116.55,29.27 112,32" fill="#a85a1f"/><rect x="99" y="19" width="13" height="13" fill="#ffb86b"/><polygon points="40,56 44.55,53.27 57.55,53.27 53,56" fill="#dfbbff"/><polygon points="53,56 57.55,53.27 57.55,66.27 53,69" fill="#63309a"/><rect x="40" y="56" width="13" height="13" fill="#c58bff"/><polygon points="69,39 73.55,36.27 86.55,36.27 82,39" fill="#b4fff0"/><polygon points="82,39 86.55,36.27 86.55,49.27 82,52" fill="#1f7a72"/><rect x="69" y="39" width="13" height="13" fill="#6be4d0"/><polygon points="98,22 102.55,19.27 115.55,19.27 111,22" fill="#ffd09a"/><polygon points="111,22 115.55,19.27 115.55,32.27 111,35" fill="#a85a1f"/><rect x="98" y="22" width="13" height="13" fill="#ffb86b"/><polygon points="39,59 43.55,56.27 56.55,56.27 52,59" fill="#dfbbff"/><polygon points="52,59 56.55,56.27 56.55,69.27 52,72" fill="#63309a"/><rect x="39" y="59" width="13" height="13" fill="#c58bff"/><polygon points="68,42 72.55,39.27 85.55,39.27 81,42" fill="#b4fff0"/><polygon points="81,42 85.55,39.27 85.55,52.27 81,55" fill="#1f7a72"/><rect x="68" y="42" width="13" height="13" fill="#6be4d0"/><polygon points="97,25 101.55,22.27 114.55,22.27 110,25" fill="#ffd09a"/><polygon points="110,25 114.55,22.27 114.55,35.27 110,38" fill="#a85a1f"/><rect x="97" y="25" width="13" height="13" fill="#ffb86b"/></svg></div><div><span class="tag">Step 2</span><h3>Embeddings</h3><p>Amazon Titan turns each passage into a vector, indexed in FAISS.</p><code>→ FAISS index</code></div></li><li style="--d:2.4s;--t:6.0s"><div class="scene"><svg viewBox="0 0 120 92" aria-hidden="true"><circle cx="54" cy="40" r="26" fill="#2a2f63" stroke="#6be4d0" stroke-width="7"/><line x1="73" y1="60" x2="98" y2="82" stroke="#6be4d0" stroke-width="10" stroke-linecap="round"/><polygon points="42,32 48.3,28.22 66.3,28.22 60,32" fill="#ffd09a"/><polygon points="60,32 66.3,28.22 66.3,46.22 60,50" fill="#a85a1f"/><rect x="42" y="32" width="18" height="18" fill="#ffb86b"/></svg></div><div><span class="tag">Step 3</span><h3>Retrieve</h3><p>The question is embedded and the closest passages are found.</p><code>→ Relevant context</code></div></li><li style="--d:3.6s;--t:6.0s"><div class="scene"><svg viewBox="0 0 120 92" aria-hidden="true"><line x1="60" y1="45" x2="20" y2="22" stroke="#9aa0e0" stroke-width="2.5"/><polygon points="10,14 16.3,10.22 34.3,10.22 28,14" fill="#ffd09a"/><polygon points="28,14 34.3,10.22 34.3,28.22 28,32" fill="#a85a1f"/><rect x="10" y="14" width="18" height="18" fill="#ffb86b"/><line x1="60" y1="45" x2="100" y2="20" stroke="#9aa0e0" stroke-width="2.5"/><polygon points="90,12 96.3,8.22 114.3,8.22 108,12" fill="#b4fff0"/><polygon points="108,12 114.3,8.22 114.3,26.22 108,30" fill="#1f7a72"/><rect x="90" y="12" width="18" height="18" fill="#6be4d0"/><line x1="60" y1="45" x2="22" y2="70" stroke="#9aa0e0" stroke-width="2.5"/><polygon points="12,62 18.3,58.22 36.3,58.22 30,62" fill="#b4fff0"/><polygon points="30,62 36.3,58.22 36.3,76.22 30,80" fill="#1f7a72"/><rect x="12" y="62" width="18" height="18" fill="#6be4d0"/><line x1="60" y1="45" x2="98" y2="70" stroke="#9aa0e0" stroke-width="2.5"/><polygon points="88,62 94.3,58.22 112.3,58.22 106,62" fill="#ffd09a"/><polygon points="106,62 112.3,58.22 112.3,76.22 106,80" fill="#a85a1f"/><rect x="88" y="62" width="18" height="18" fill="#ffb86b"/><polygon points="44,32 53.8,26.12 81.8,26.12 72,32" fill="#dfbbff"/><polygon points="72,32 81.8,26.12 81.8,54.120000000000005 72,60" fill="#63309a"/><rect x="44" y="32" width="28" height="28" fill="#c58bff"/><text x="58.0" y="50.0" text-anchor="middle" font-size="11" font-weight="700" font-family="system-ui" fill="#10122a">AI</text></svg></div><div><span class="tag">Step 4</span><h3>Agents reason</h3><p>Agents call tools, use memory and work through steps.</p><code>→ Plan + tool results</code></div></li><li style="--d:4.8s;--t:6.0s"><div class="scene"><svg viewBox="0 0 120 92" aria-hidden="true"><polygon points="32,24 50.2,13.08 102.2,13.08 84,24" fill="#b4fff0"/><polygon points="84,24 102.2,13.08 102.2,65.08 84,76" fill="#1f7a72"/><rect x="32" y="24" width="52" height="52" fill="#6be4d0"/><text x="58.0" y="54.0" text-anchor="middle" font-size="11" font-weight="700" font-family="system-ui" fill="#10122a">{ ✓ }</text></svg></div><div><span class="tag">Step 5</span><h3>Answer</h3><p>A foundation model writes a response grounded in the context.</p><code>→ Answer or summary</code></div></li></ol><h2>Highlights</h2><div class="grid"><div class="card feature"><h3>Semantic search</h3><p>Embeddings and FAISS find text by meaning, not only keywords.</p></div><div class="card feature"><h3>Agent teamwork</h3><p>Tool calling, function calling and multi-step reasoning.</p></div><div class="card feature"><h3>Memory</h3><p>Conversations keep their context.</p></div><div class="card feature"><h3>Web interface</h3><p>An interactive place to ask, read and summarise.</p></div></div><h2>Impact</h2><ul class="list"><li>Conversational memory and multi-step reasoning</li><li>Interactive web interface</li><li>Optimised retrieval for better response quality</li></ul><h2>Built with</h2><div class="chips"><span>Python</span><span>LangChain</span><span>OpenAI API</span><span>AWS Bedrock</span><span>Amazon Titan</span><span>FAISS</span></div><h2>Technical deep dive</h2><div class="grid"><div class="card feature"><h3>Ingestion</h3><p>Documents are processed and converted into dense vector embeddings.</p></div><div class="card feature"><h3>Vector similarity search</h3><p>FAISS retrieves the nearest passages to the query embedding.</p></div><div class="card feature"><h3>Grounded generation</h3><p>Retrieved context is placed in the prompt so the foundation model answers from evidence.</p></div><div class="card feature"><h3>Agent orchestration</h3><p>Function calling lets agents choose tools and carry out multi-step tasks.</p></div><div class="card feature"><h3>Conversation state</h3><p>Memory carries context across turns.</p></div></div><blockquote>“A good answer begins with finding the right page.”</blockquote><a class="btn ghost" href="projects.html">← All projects</a></main>
-<footer class="wrap">© 2026 Pratusha Pandey</footer>
-<details class="bot"><summary class="btn">Ask me</summary><iframe src="https://pratushapandey-chatbot.onrender.com" title="Portfolio assistant" loading="lazy"></iframe></details></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Multi-Agent Knowledge Discovery | Pratusha Pandey</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css?v=6" />
+  </head>
+  <body>
+    <nav class="wrap">
+      <strong>PP</strong>
+      <div>
+        <a href="index.html">Home</a><a href="about.html">About</a
+        ><a href="projects.html" class="on">Projects</a><a href="contact.html">Contact</a>
+      </div>
+    </nav>
+    <main class="wrap">
+      <span class="tag" style="margin-top: 56px">Generative AI · Agents</span>
+      <h1 class="grad" style="margin-top: 0">Multi-Agent Knowledge Discovery</h1>
+      <p class="lead">Ask a question, and agents search, reason and summarise.</p>
+      <h2>The problem</h2>
+      <p>
+        A generative AI platform for question answering, summarisation, knowledge retrieval and research
+        automation.
+      </p>
+      <h2>Overview</h2>
+      <p style="margin-bottom: 14px">
+        Searching through documents by hand is slow. This platform lets a user ask in plain language and get
+        an answer built from the relevant passages.
+      </p>
+      <p style="margin-bottom: 14px">
+        Retrieval-Augmented Generation finds the context first and then writes the response. Multi-agent
+        workflows add memory, tool calling and step-by-step reasoning for longer tasks.
+      </p>
+      <h2>How it works</h2>
+      <p class="lead">Follow the data from left to right. Outputs shown are illustrative.</p>
+      <ol class="pipe">
+        <li style="--d: 0s; --t: 6s">
+          <div class="scene">
+            <svg viewBox="0 0 120 92" aria-hidden="true">
+              <g transform="rotate(0 60 45)">
+                <rect x="40" y="16" width="52" height="66" rx="4" fill="#22264d" />
+                <rect x="34" y="10" width="52" height="66" rx="4" fill="#f4f1ea" />
+                <rect x="41" y="20" width="38" height="4" rx="2" fill="#6be4d0" />
+                <rect x="41" y="29" width="30" height="4" rx="2" fill="#6be4d0" />
+                <rect x="41" y="38" width="22" height="4" rx="2" fill="#6be4d0" />
+                <rect x="41" y="47" width="38" height="4" rx="2" fill="#6be4d0" />
+                <rect x="42" y="58" width="1" height="12" fill="#10122a" />
+                <rect x="46" y="58" width="2" height="12" fill="#10122a" />
+                <rect x="50" y="58" width="3" height="12" fill="#10122a" />
+                <rect x="54" y="58" width="1" height="12" fill="#10122a" />
+                <rect x="58" y="58" width="2" height="12" fill="#10122a" />
+                <rect x="62" y="58" width="3" height="12" fill="#10122a" />
+                <rect x="66" y="58" width="1" height="12" fill="#10122a" />
+                <rect x="70" y="58" width="2" height="12" fill="#10122a" />
+                <rect x="74" y="58" width="3" height="12" fill="#10122a" />
+                <rect x="78" y="58" width="1" height="12" fill="#10122a" />
+              </g>
+            </svg>
+          </div>
+          <div>
+            <span class="tag">Step 1</span>
+            <h3>Documents</h3>
+            <p>Source documents are ingested and prepared.</p>
+            <code>→ Passages</code>
+          </div>
+        </li>
+        <li style="--d: 1.2s; --t: 6s">
+          <div class="scene">
+            <svg viewBox="0 0 120 92" aria-hidden="true">
+              <polygon points="12,16 16.55,13.27 29.55,13.27 25,16" fill="#ffd09a" />
+              <polygon points="25,16 29.55,13.27 29.55,26.27 25,29" fill="#a85a1f" />
+              <rect x="12" y="16" width="13" height="13" fill="#ffb86b" />
+              <polygon points="41,53 45.55,50.27 58.55,50.27 54,53" fill="#dfbbff" />
+              <polygon points="54,53 58.55,50.27 58.55,63.27 54,66" fill="#63309a" />
+              <rect x="41" y="53" width="13" height="13" fill="#c58bff" />
+              <polygon points="70,36 74.55,33.27 87.55,33.27 83,36" fill="#b4fff0" />
+              <polygon points="83,36 87.55,33.27 87.55,46.27 83,49" fill="#1f7a72" />
+              <rect x="70" y="36" width="13" height="13" fill="#6be4d0" />
+              <polygon points="99,19 103.55,16.27 116.55,16.27 112,19" fill="#ffd09a" />
+              <polygon points="112,19 116.55,16.27 116.55,29.27 112,32" fill="#a85a1f" />
+              <rect x="99" y="19" width="13" height="13" fill="#ffb86b" />
+              <polygon points="40,56 44.55,53.27 57.55,53.27 53,56" fill="#dfbbff" />
+              <polygon points="53,56 57.55,53.27 57.55,66.27 53,69" fill="#63309a" />
+              <rect x="40" y="56" width="13" height="13" fill="#c58bff" />
+              <polygon points="69,39 73.55,36.27 86.55,36.27 82,39" fill="#b4fff0" />
+              <polygon points="82,39 86.55,36.27 86.55,49.27 82,52" fill="#1f7a72" />
+              <rect x="69" y="39" width="13" height="13" fill="#6be4d0" />
+              <polygon points="98,22 102.55,19.27 115.55,19.27 111,22" fill="#ffd09a" />
+              <polygon points="111,22 115.55,19.27 115.55,32.27 111,35" fill="#a85a1f" />
+              <rect x="98" y="22" width="13" height="13" fill="#ffb86b" />
+              <polygon points="39,59 43.55,56.27 56.55,56.27 52,59" fill="#dfbbff" />
+              <polygon points="52,59 56.55,56.27 56.55,69.27 52,72" fill="#63309a" />
+              <rect x="39" y="59" width="13" height="13" fill="#c58bff" />
+              <polygon points="68,42 72.55,39.27 85.55,39.27 81,42" fill="#b4fff0" />
+              <polygon points="81,42 85.55,39.27 85.55,52.27 81,55" fill="#1f7a72" />
+              <rect x="68" y="42" width="13" height="13" fill="#6be4d0" />
+              <polygon points="97,25 101.55,22.27 114.55,22.27 110,25" fill="#ffd09a" />
+              <polygon points="110,25 114.55,22.27 114.55,35.27 110,38" fill="#a85a1f" />
+              <rect x="97" y="25" width="13" height="13" fill="#ffb86b" />
+            </svg>
+          </div>
+          <div>
+            <span class="tag">Step 2</span>
+            <h3>Embeddings</h3>
+            <p>Amazon Titan turns each passage into a vector, indexed in FAISS.</p>
+            <code>→ FAISS index</code>
+          </div>
+        </li>
+        <li style="--d: 2.4s; --t: 6s">
+          <div class="scene">
+            <svg viewBox="0 0 120 92" aria-hidden="true">
+              <circle cx="54" cy="40" r="26" fill="#2a2f63" stroke="#6be4d0" stroke-width="7" />
+              <line
+                x1="73"
+                y1="60"
+                x2="98"
+                y2="82"
+                stroke="#6be4d0"
+                stroke-width="10"
+                stroke-linecap="round"
+              />
+              <polygon points="42,32 48.3,28.22 66.3,28.22 60,32" fill="#ffd09a" />
+              <polygon points="60,32 66.3,28.22 66.3,46.22 60,50" fill="#a85a1f" />
+              <rect x="42" y="32" width="18" height="18" fill="#ffb86b" />
+            </svg>
+          </div>
+          <div>
+            <span class="tag">Step 3</span>
+            <h3>Retrieve</h3>
+            <p>The question is embedded and the closest passages are found.</p>
+            <code>→ Relevant context</code>
+          </div>
+        </li>
+        <li style="--d: 3.6s; --t: 6s">
+          <div class="scene">
+            <svg viewBox="0 0 120 92" aria-hidden="true">
+              <line x1="60" y1="45" x2="20" y2="22" stroke="#9aa0e0" stroke-width="2.5" />
+              <polygon points="10,14 16.3,10.22 34.3,10.22 28,14" fill="#ffd09a" />
+              <polygon points="28,14 34.3,10.22 34.3,28.22 28,32" fill="#a85a1f" />
+              <rect x="10" y="14" width="18" height="18" fill="#ffb86b" />
+              <line x1="60" y1="45" x2="100" y2="20" stroke="#9aa0e0" stroke-width="2.5" />
+              <polygon points="90,12 96.3,8.22 114.3,8.22 108,12" fill="#b4fff0" />
+              <polygon points="108,12 114.3,8.22 114.3,26.22 108,30" fill="#1f7a72" />
+              <rect x="90" y="12" width="18" height="18" fill="#6be4d0" />
+              <line x1="60" y1="45" x2="22" y2="70" stroke="#9aa0e0" stroke-width="2.5" />
+              <polygon points="12,62 18.3,58.22 36.3,58.22 30,62" fill="#b4fff0" />
+              <polygon points="30,62 36.3,58.22 36.3,76.22 30,80" fill="#1f7a72" />
+              <rect x="12" y="62" width="18" height="18" fill="#6be4d0" />
+              <line x1="60" y1="45" x2="98" y2="70" stroke="#9aa0e0" stroke-width="2.5" />
+              <polygon points="88,62 94.3,58.22 112.3,58.22 106,62" fill="#ffd09a" />
+              <polygon points="106,62 112.3,58.22 112.3,76.22 106,80" fill="#a85a1f" />
+              <rect x="88" y="62" width="18" height="18" fill="#ffb86b" />
+              <polygon points="44,32 53.8,26.12 81.8,26.12 72,32" fill="#dfbbff" />
+              <polygon points="72,32 81.8,26.12 81.8,54.120000000000005 72,60" fill="#63309a" />
+              <rect x="44" y="32" width="28" height="28" fill="#c58bff" />
+              <text
+                x="58.0"
+                y="50.0"
+                text-anchor="middle"
+                font-size="11"
+                font-weight="700"
+                font-family="system-ui"
+                fill="#10122a"
+              >
+                AI
+              </text>
+            </svg>
+          </div>
+          <div>
+            <span class="tag">Step 4</span>
+            <h3>Agents reason</h3>
+            <p>Agents call tools, use memory and work through steps.</p>
+            <code>→ Plan + tool results</code>
+          </div>
+        </li>
+        <li style="--d: 4.8s; --t: 6s">
+          <div class="scene">
+            <svg viewBox="0 0 120 92" aria-hidden="true">
+              <polygon points="32,24 50.2,13.08 102.2,13.08 84,24" fill="#b4fff0" />
+              <polygon points="84,24 102.2,13.08 102.2,65.08 84,76" fill="#1f7a72" />
+              <rect x="32" y="24" width="52" height="52" fill="#6be4d0" />
+              <text
+                x="58.0"
+                y="54.0"
+                text-anchor="middle"
+                font-size="11"
+                font-weight="700"
+                font-family="system-ui"
+                fill="#10122a"
+              >
+                { ✓ }
+              </text>
+            </svg>
+          </div>
+          <div>
+            <span class="tag">Step 5</span>
+            <h3>Answer</h3>
+            <p>A foundation model writes a response grounded in the context.</p>
+            <code>→ Answer or summary</code>
+          </div>
+        </li>
+      </ol>
+      <h2>Highlights</h2>
+      <div class="grid">
+        <div class="card feature">
+          <h3>Semantic search</h3>
+          <p>Embeddings and FAISS find text by meaning, not only keywords.</p>
+        </div>
+        <div class="card feature">
+          <h3>Agent teamwork</h3>
+          <p>Tool calling, function calling and multi-step reasoning.</p>
+        </div>
+        <div class="card feature">
+          <h3>Memory</h3>
+          <p>Conversations keep their context.</p>
+        </div>
+        <div class="card feature">
+          <h3>Web interface</h3>
+          <p>An interactive place to ask, read and summarise.</p>
+        </div>
+      </div>
+      <h2>Impact</h2>
+      <ul class="list">
+        <li>Conversational memory and multi-step reasoning</li>
+        <li>Interactive web interface</li>
+        <li>Optimised retrieval for better response quality</li>
+      </ul>
+      <h2>Built with</h2>
+      <div class="chips">
+        <span>Python</span><span>LangChain</span><span>OpenAI API</span><span>AWS Bedrock</span
+        ><span>Amazon Titan</span><span>FAISS</span>
+      </div>
+      <h2>Technical deep dive</h2>
+      <div class="grid">
+        <div class="card feature">
+          <h3>Ingestion</h3>
+          <p>Documents are processed and converted into dense vector embeddings.</p>
+        </div>
+        <div class="card feature">
+          <h3>Vector similarity search</h3>
+          <p>FAISS retrieves the nearest passages to the query embedding.</p>
+        </div>
+        <div class="card feature">
+          <h3>Grounded generation</h3>
+          <p>Retrieved context is placed in the prompt so the foundation model answers from evidence.</p>
+        </div>
+        <div class="card feature">
+          <h3>Agent orchestration</h3>
+          <p>Function calling lets agents choose tools and carry out multi-step tasks.</p>
+        </div>
+        <div class="card feature">
+          <h3>Conversation state</h3>
+          <p>Memory carries context across turns.</p>
+        </div>
+      </div>
+      <blockquote>“A good answer begins with finding the right page.”</blockquote>
+      <a class="btn ghost" href="projects.html">← All projects</a>
+    </main>
+    <footer class="wrap">© 2026 Pratusha Pandey</footer>
+    <details class="bot">
+      <summary class="btn">Ask me</summary>
+      <iframe
+        src="https://pratushapandey-chatbot.onrender.com"
+        title="Portfolio assistant"
+        loading="lazy"
+      ></iframe>
+    </details>
+  </body>
+</html>
