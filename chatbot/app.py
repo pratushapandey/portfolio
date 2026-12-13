@@ -49,7 +49,19 @@ def ask_ai(question: str) -> str:
         return "I'm busy right now. Please try again in a minute."
 
 
+SUGGESTIONS = [
+    "What are her skills?",
+    "Tell me about her experience",
+    "What projects has she worked on?",
+    "What is Paper Trail?",
+    "What did she study?",
+    "How can I contact her?",
+]
+
+
 def page(question: str = "", answer: str = "") -> str:
+    chips = "".join(f'<button class="chip" name="question" value="{html.escape(s)}">{html.escape(s)}</button>'
+                    for s in SUGGESTIONS)
     chat = ""
     if question:
         chat = f'<p class="me">{html.escape(question)}</p><p>{html.escape(answer)}</p>'
@@ -57,9 +69,11 @@ def page(question: str = "", answer: str = "") -> str:
 <style>body{{background:#181b36;color:#f4f1ea;font:15px/1.6 system-ui;margin:16px}}
 p{{background:#262a52;border-radius:12px;padding:10px 14px;white-space:pre-wrap}}.me{{background:#c58bff;color:#140f26}}
 input,button{{font-size:16px;border-radius:10px;border:0;padding:10px}}input{{width:100%;box-sizing:border-box;margin-bottom:8px}}
-button{{background:#ffb86b;cursor:pointer}}</style>
+button{{background:#ffb86b;cursor:pointer}}.chips{{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}}
+.chip{{background:none;color:#f4f1ea;border:1px solid #c58bff;border-radius:99px;font-size:13px;padding:6px 12px}}</style>
 <p>Hi! Ask me anything about Pratusha's work.</p>{chat}
-<form method="post" action="/"><input name="question" maxlength="300" required placeholder="Type your question"><button>Ask</button></form>"""
+<form method="post" action="/"><input name="question" maxlength="300" required placeholder="Type your question"><button>Ask</button></form>
+<form method="post" action="/" class="chips">{chips}</form>"""
 
 
 @app.get("/", response_class=HTMLResponse)
