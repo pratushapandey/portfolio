@@ -1,0 +1,44 @@
+
+:root{--bg:#0e1024;--card:#181b36;--ink:#f4f1ea;--mute:#b4b6d0;--line:#2e3157;--a:#ffb86b;--b:#c58bff;--c:#6be4d0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg) radial-gradient(900px 500px at 10% -10%,#3b1f6b88,transparent),var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif;min-height:100vh;overflow-x:hidden}
+body{background:radial-gradient(900px 500px at 0% 0%,#4a2580aa,transparent 70%),radial-gradient(700px 500px at 100% 20%,#0f5c6e88,transparent 70%),var(--bg)}
+a{color:var(--c)}
+h1,h2,h3,blockquote{font-family:Fraunces,Georgia,serif;line-height:1.2}
+.wrap{max-width:960px;margin:0 auto;padding-left:20px;padding-right:20px}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:22px}
+nav a{color:var(--mute);text-decoration:none;margin-right:16px}
+nav a.on,nav a:hover{color:var(--a)}
+.grad{background:linear-gradient(90deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero{min-height:80vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:40px 20px}
+.hero h1{font-size:clamp(3rem,11vw,6.5rem)}
+.hero p{color:var(--mute);max-width:520px;margin:18px auto 32px;font-size:1.15rem}
+h1{font-size:clamp(2.2rem,6vw,3.4rem);margin:56px 0 14px}
+h2{font-size:1.6rem;margin:46px 0 18px}
+.lead{color:var(--mute);font-size:1.12rem;max-width:700px}
+.btn{display:inline-block;padding:12px 24px;border-radius:99px;background:linear-gradient(90deg,var(--a),var(--b));color:#140f26;font-weight:600;text-decoration:none;margin:0 6px 10px}
+.btn.ghost{background:none;border:1px solid var(--line);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{display:block;background:linear-gradient(160deg,#1f2346,var(--card));border:1px solid var(--line);border-radius:18px;padding:24px;color:var(--ink);text-decoration:none;transition:.25s}
+a.card:hover{transform:translateY(-6px);border-color:var(--b);box-shadow:0 14px 40px #c58bff33}
+.card p{color:var(--mute);font-size:.95rem}
+.tag{display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--c);margin-bottom:8px}
+blockquote{font-style:italic;font-size:1.35rem;border-left:3px solid var(--a);padding:6px 0 6px 20px;margin:44px 0;color:#ffe9cf}
+blockquote cite{display:block;font:normal .85rem Inter,system-ui,sans-serif;color:var(--mute);margin-top:8px}
+.flow{display:flex;flex-wrap:wrap;gap:10px;counter-reset:s;list-style:none}
+.flow li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;flex:1 1 170px}
+.flow li:before{content:counter(s);display:block;color:var(--a);font:600 1.3rem Fraunces,serif}
+ul.list{padding-left:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{border:1px solid var(--line);border-radius:99px;padding:4px 14px;font-size:.9rem}
+footer{color:var(--mute);font-size:.85rem;padding-top:60px;padding-bottom:100px;text-align:center}
+#bot-btn{position:fixed;right:18px;bottom:18px;border:0;cursor:pointer;margin:0;z-index:3;font:600 1rem Inter,system-ui,sans-serif}
+#bot{position:fixed;right:18px;bottom:80px;width:min(350px,calc(100vw - 36px));height:min(470px,calc(100vh - 110px));background:var(--card);border:1px solid var(--b);border-radius:18px;display:flex;flex-direction:column;overflow:hidden;z-index:3}
+#bot[hidden]{display:none}
+#log{flex:1;overflow:auto;padding:14px;font-size:.92rem;line-height:1.5}
+#log div{margin-bottom:10px;padding:8px 12px;border-radius:12px;background:#262a52;width:fit-content;max-width:90%}
+#log div.me{margin-left:auto;background:var(--b);color:#140f26}
+#chips{display:flex;gap:6px;overflow:auto;padding:0 10px 8px}
+#chips button{background:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:4px 10px;white-space:nowrap;cursor:pointer}
+#ask{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line)}
+#ask input{flex:1;min-width:0;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:9px;font-size:16px}
+#ask button{border:0;border-radius:10px;background:var(--a);padding:0 14px;cursor:pointer}

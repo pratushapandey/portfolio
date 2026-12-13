@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Trail | Pratusha Pandey</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<nav class="wrap"><strong>PP</strong><div><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" class="on">Projects</a><a href="contact.html">Contact</a></div></nav>
+<main class="wrap"><span class="tag" style="margin-top:56px">Personal · In progress</span><h1 class="grad" style="margin-top:0">Paper Trail</h1><p class="lead">A research assistant that cites the page for every claim, and says so when it cannot.</p><h2>The problem</h2><p>Chatbots often answer confidently without proof. Paper Trail only answers from your PDFs and shows where each sentence came from.</p><h2>Planned architecture</h2><ol class="flow"><li>Parse PDFs and chunk by section, keeping page numbers</li><li>Hybrid search: BM25 keywords plus FAISS vectors</li><li>Re-rank the best passages</li><li>Generate an answer with page citations</li><li>Check each claim against its source, or refuse</li></ol><h2>What it aims to prove</h2><ul class="list"><li>Goal: every sentence traceable to a page</li><li>Goal: a 50-question test set for retrieval and faithfulness</li><li>Goal: compare models on accuracy, cost and speed</li></ul><h2>Planned stack</h2><div class="chips"><span>Python</span><span>FastAPI</span><span>LangChain</span><span>FAISS</span><span>BM25</span><span>AWS Bedrock</span><span>Streamlit</span></div><blockquote>“Trust, but show the page number.”</blockquote><a class="btn ghost" href="projects.html">← All projects</a></main>
+<footer class="wrap">© 2026 Pratusha Pandey</footer>
+<script src="chatbot.js"></script></body></html>
