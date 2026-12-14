@@ -15,6 +15,7 @@ Education: B.Tech Computer Science and Engineering, Maulana Abul Kalam Azad Univ
 Industry project 1, Document Intelligence and Data Validation: OpenCV, Tesseract, ZXing, Pyzbar, Playwright, SQL, multiprocessing. Extraction accuracy up 20-25%, execution time down 60%, manual effort down 70%.
 Industry project 2, Text Classification Engine: BERT and Hugging Face. 90%+ classification accuracy, reliability up 15-20%.
 Industry project 3, Multi-Agent Knowledge Discovery: RAG with LangChain, FAISS, AWS Bedrock, Amazon Titan; agents with memory and tool calling.
+Personal project, Cashlume: a live, free expense tracker for India with budgets, AI assistance and a daily safe-to-spend figure, at https://cashlume.onrender.com/
 Personal project, Paper Trail: answers questions from PDFs with page citations. IN PROGRESS, not finished.
 Personal project, Sentinel Ops: multi-agent incident triage. DESIGN STAGE, not built.
 Skills: Python, PySpark, SQL, C++, PyTorch, TensorFlow, Scikit-learn, LLMs, RAG, AI agents, AWS.

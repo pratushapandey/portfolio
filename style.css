@@ -546,3 +546,12 @@ main h1 {
     sans-serif;
   margin: 0;
 }
+
+/* Cashlume card matches the other project cards */
+div.card:not(.feature):not(.contact) > a:not([target]) { color: var(--ink); text-decoration: none; }
+div.card:has(a .art) { transition: 0.25s; }
+div.card:has(a .art):hover {
+  transform: perspective(800px) rotateX(5deg) rotateY(-6deg) translateY(-8px);
+  border-color: var(--b);
+  box-shadow: 0 14px 40px #c58bff33;
+}
